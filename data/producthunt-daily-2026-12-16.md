@@ -8,7 +8,7 @@
 
 ![Venice](https://ph-files.imgix.net/97baee49-6dda-47f5-8a47-91d2c56e1976.jpeg)
 
-**关键词**：censorship, resistant AI, Unlock unlimited intelligence, Venice, Private
+**关键词**：censorship, Venice, resistant AI, Unlock unlimited intelligence, Private
 **票数**: 🔺566
 **是否精选**：是
 **发布时间**：2025年03月08日 AM12:01 (北京时间)
@@ -23,7 +23,7 @@
 
 ![Mistral OCR](https://ph-files.imgix.net/4224517b-29e4-4944-98c9-2eee59374870.png)
 
-**关键词**：Mistral OCR, Introducing the world's most powerful document understanding API
+**关键词**：Introducing the world's most powerful document understanding API, Mistral OCR
 **票数**: 🔺477
 **是否精选**：是
 **发布时间**：2025年03月08日 AM12:01 (北京时间)
